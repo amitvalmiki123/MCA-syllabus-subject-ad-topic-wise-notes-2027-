@@ -1,6 +1,16 @@
+<div align="center">
+
 # 🎯 Exam Quick Revision — Units 1, 2, 3 (Night-before-exam file)
 
+### *Exam se pehli raat — sirf ye file padho (15–20 minute)*
+
+</div>
+
+---
+
+> [!NOTE]
 > **Kaise use karo:** Exam se pehli raat sirf ye file padho (15-20 minute). Unit-wise `1-line definition → table → diagram` format me sabse important cheezein hain. Detail notes: [Unit 1](Unit-1-OOP-Concepts.md) · [Unit 2](Unit-2-Cpp-Basics.md) · [Unit 3](Unit-3-Classes-Inheritance-Polymorphism.md)
+
 
 ---
 
@@ -99,8 +109,10 @@
 
 ### ⭐ Overloading vs Overriding — 1 line
 
+> [!NOTE]
 > Over**loading** = ek class, ek naam, kai param (compiler chunta hai).
 > Over**riding** = do classes, ek naam, ek signature (derived wala run time par jeet ta hai).
+
 
 ---
 

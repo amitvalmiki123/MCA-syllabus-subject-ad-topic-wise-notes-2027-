@@ -1,6 +1,16 @@
+<div align="center">
+
 # Unit 1 — Introduction to OOP (Concepts)
 
+### *OOP Concepts • Theory Unit — Definitions, Tables aur Diagrams ke saath*
+
+</div>
+
+---
+
+> [!NOTE]
 > **Syllabus line:** *Introduction to procedural and object-oriented programming paradigms. Need, advantages and applications of OOPs. Basic concepts including objects, classes, attributes, methods, state, behaviour and identity of objects. Introduction to Encapsulation, abstraction, inheritance, polymorphism, message passing and dynamic binding. Classes and objects, data members and member functions, access control and access specifiers. Association, aggregation and composition.*
+
 
 **Is unit me kya hai?** Ye pura **theory/concept** unit hai. Isme code kam hai, definitions zyada. Exam me yahan se 1-mark (definition), 5-mark (short note) aur 15-mark (procedural vs OOP table, relationships ka difference) — teeno tarah ke sawal aate hain.
 
@@ -8,10 +18,12 @@
 
 ## 1.1 Programming Paradigm kya hota hai?
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **programming paradigm** is a fundamental style or approach of writing programs — it decides how we organize code, data and logic while solving a problem.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Paradigm matlab "sochne ka tareeka". Jaise ghar banane ke alag-alag styles hote hain (purana haveli style, modern flat style), waise hi program likhne ke bhi styles hote hain. 2 sabse important styles jo syllabus me hain:
 
 1. **Procedural Programming** (purana style, C language ispar based hai)
@@ -29,10 +41,12 @@ flowchart TD
 
 ## 1.2 Procedural Programming kya hai?
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Procedural programming** is a programming paradigm in which a program is divided into a number of **functions (procedures)**, and data is processed by these functions. Data and functions are kept separate.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Socho ek calculator app hai. Procedural style me tumhare paas **data** (numbers) ek taraf pada hai, aur **functions** (`add()`, `subtract()`, `multiply()`) dusri taraf. Koi bhi function us data ko uthake badal sakta hai. Koi **security / taala** nahi hai data par.
 
 ```
@@ -61,16 +75,20 @@ int main() {
     return 0;
 }
 ```
-> ⚠️ Problem dekho: koi bhi `balance = -99999;` likh sakta hai. Data safe nahi hai. Yahi problem OOP solve karta hai.
+> [!WARNING]
+> Problem dekho: koi bhi `balance = -99999;` likh sakta hai. Data safe nahi hai. Yahi problem OOP solve karta hai.
+
 
 ---
 
 ## 1.3 Object-Oriented Programming (OOP) kya hai?
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Object-Oriented Programming (OOP)** is a paradigm based on the concept of **objects**, where a program is divided into objects. Each object combines **data (attributes)** and **functions (methods)** into a single unit called a **class**, and objects interact with each other by **message passing**. Its main features are encapsulation, abstraction, inheritance and polymorphism.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 OOP me data aur function ko **ek dabbe (class) me band** kar dete hain. Dabbe ke bahar wala sirf button dabata hai (method call karta hai), andar ka data seedha touch nahi kar sakta.
 
 **Real-life example:** ATM machine. Tumhe button dabana padta hai (withdraw). Tum machine khol ke andar cash seedha nahi nikaal sakte. Data (paisa) andar safe hai, sirf sahi tareeke (method) se bahar aata hai.
@@ -88,6 +106,9 @@ flowchart LR
 
 ## 1.4 Procedural vs OOP — Difference Table ⭐ (15 marks ke liye sabse important)
 
+> [!IMPORTANT]
+> ⭐ **Ye table 15-marker ke liye sabse important hai — isko rat lo!**
+
 | Basis | Procedural Programming | Object-Oriented Programming |
 |---|---|---|
 | **Focus** | Functions (procedures) par | Objects par |
@@ -104,7 +125,7 @@ flowchart LR
 
 ## 1.5 OOP ki Need kyon padi? (Procedural ki problems)
 
-### 📌 Exam Definition (5 marks ke liye points)
+### 📌 DEFINITION — Exam me likhne ke liye (5 marks ke liye points)
 Procedural programming me ye problems aayi, jinhe door karne ke liye OOP ki need padi:
 
 1. **No data security:** Data global hota tha, koi bhi function use galat tareeke se badal sakta tha → galat results, bugs.
@@ -114,7 +135,9 @@ Procedural programming me ye problems aayi, jinhe door karne ke liye OOP ki need
 5. **Error finding mushkil:** Bade procedural programs me error kahan hai, dhundhna mushkil tha.
 
 ### 💡 Easy line yaad rakhne ke liye
+> [!TIP]
 > *"Procedural me data khula pada tha, program bada hote hi sab gadbad ho gaya — isliye data ko band karke (class) rakhne wala style chahiye tha, wahi OOP hai."*
+
 
 ---
 
@@ -144,7 +167,9 @@ Procedural programming me ye problems aayi, jinhe door karne ke liye OOP ki need
 | **Simulation & Real-time systems** | Train, Flight, Traffic simulation objects se |
 | **Mobile & Web apps** | Java/C++ se bane apps, frameworks |
 
+> [!NOTE]
 > Ek line me: **"Jahan real-world cheezein model karni hon aur program bada ho, wahan OOP use hota hai."**
+
 
 ---
 
@@ -152,8 +177,10 @@ Procedural programming me ye problems aayi, jinhe door karne ke liye OOP ki need
 
 ### 1.8.1 Class
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **class** is a user-defined data type / blueprint (template) that describes what an object will look like — it defines the **attributes (data members)** and **behaviour (member functions)** that objects of that class will have. Class itself does not occupy memory; memory is given to objects.
+
 
 #### 💡 Easy me samajho
 Class = **naksha (blueprint)**. Jaise ghar ka naksha khud ghar nahi hota, usse bane ghar asal cheez hote hain. Waise hi class ek **design** hai, asal cheez **object** hai.
@@ -175,8 +202,10 @@ Class = **naksha (blueprint)**. Jaise ghar ka naksha khud ghar nahi hota, usse b
 
 ### 1.8.2 Object
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > An **object** is an instance (a real copy) of a class. It is a runtime entity that has its own state (values of data members) and memory space. Many objects can be created from one class.
+
 
 #### 💡 Easy me samajho
 Class student ka **form/template** hai, object **saal me bhara hua ek actual student** hai. Har object ki apni copy hoti hai — s1 ka roll badalne se s2 par koi fark nahi padta.
@@ -190,15 +219,19 @@ Class student ka **form/template** hai, object **saal me bhara hua ek actual stu
 
 ### 1.8.3 Attributes (Data Members)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Attributes** are the data variables declared inside a class. They represent the **properties/state** of an object. In C++, attributes are called **data members**.
+
 
 Example: class `Student` me `roll` aur `name` attributes hain.
 
 ### 1.8.4 Methods (Member Functions)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Methods** are the functions declared inside a class. They represent the **behaviour/actions** that an object can perform. In C++, methods are called **member functions**.
+
 
 Example: class `Student` ka `display()` ek method hai.
 
@@ -233,7 +266,9 @@ int main() {
 Roll: 101, Name: Amit
 ```
 
+> [!TIP]
 > **Yaad karo:** Object banane ke baad data members ko `.` (dot operator) se access karte hain — `s1.roll`. Functions ko bhi `s1.display()`.
+
 
 ---
 
@@ -248,7 +283,7 @@ flowchart LR
     O --> I["Identity<br/>kaunsi cheez hai?<br/>(alag pehchan)"]
 ```
 
-### 📌 Exam Definitions
+### 📌 DEFINITION — Exam me likhne ke liyes
 
 | Term | Definition | Example (Student object) |
 |---|---|---|
@@ -262,7 +297,9 @@ flowchart LR
 - **Behaviour** = wo kya kar sakta hai (display karna)
 - **Identity** = wo *kaun hai* — memory me uska address, jo use dusre student object se alag karta hai, chahe values same hon.
 
+> [!TIP]
 > **Memory trick:** **State = kya hai (data), Behaviour = kya karta hai (function), Identity = kaun hai (address/pehchan).**
+
 
 ---
 
@@ -280,8 +317,10 @@ flowchart TD
 
 ### 1.10.1 Encapsulation (Data Hiding)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Encapsulation** is the mechanism of binding data (attributes) and the functions that operate on them into a single unit (class), and restricting direct access to data from outside the class. It is also called **data hiding**.
+
 
 #### 💡 Easy me samajho
 Data ko public me khula mat rakho. Data ko **private** rakho (dabbe ke andar band), aur bahar walo ko sirf **methods** (darwaza) do. Jaise ATM: paisa andar band hai, sirf withdraw/deposit button use kar sakte ho, paisa seedha haath nahi laga sakte.
@@ -307,12 +346,16 @@ public:
 ```
 **Output:** `Balance: 3800` (5000 deposit − 1200 withdraw)
 
+> [!NOTE]
 > Dekho — `balance` ko koi bahar se `acc.balance = -5000;` nahi kar sakta. Sirf sahi method se amount badlega. Yahi encapsulation hai.
+
 
 ### 1.10.2 Abstraction
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Abstraction** means displaying only the essential features of an object and hiding the unnecessary implementation details from the user. The user interacts with the object through interfaces (methods), without knowing how it works inside.
+
 
 #### 💡 Easy me samajho
 Gaadi chalate ho — tumhe petrol engine ke andar piston kaise hota hai, ye jaanna zaroori nahi. Tumhe bas **steering, accelerator, brake** chahiye (interface). Andar ki complexity chhupi hai — wahi abstraction hai.
@@ -326,12 +369,16 @@ Calculator app ka `+` button bhi abstraction hai: tum result jaante ho, andar ka
 | **Kaise?** | Access specifiers (`private`) | Sirf interface methods dikhana |
 | **Example** | BankAccount ka `balance` private | Car ke sirf controls dikhna |
 
+> [!TIP]
 > **Simple yaad:** Encapsulation = **data band karo**. Abstraction = **detail chhupao, sirf kaam dikhao**. Dono aksar saath kaam karte hain.
+
 
 ### 1.10.3 Inheritance (Intro — detail Unit 3 me)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Inheritance** is the mechanism by which a new class (derived class) acquires the properties (data members and member functions) of an existing class (base class), so existing code can be reused.
+
 
 #### 💡 Easy me samajho
 Jaise baccha apne maa-baap se genes (properties) leta hai — aankhon ka rang, height wagera — waise hi nayi class purani class se properties **udhaar** leti hai. Baccha apni alag pehchan bhi rakhta hai, sab kuch copy nahi hota.
@@ -346,8 +393,10 @@ Jaise baccha apne maa-baap se genes (properties) leta hai — aankhon ka rang, h
 
 ### 1.10.4 Polymorphism (Intro — detail Unit 3 me)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Polymorphism** means "many forms". It is the ability of a function/object to behave differently in different situations. The same function name can perform different tasks depending on the object/caller.
+
 
 #### 💡 Easy me samajho
 "Draw" naam ka button shape par lagao: Circle par dabao to circle banta hai, Rectangle par dabao to rectangle. **Naam ek, kaam alag** — yahi polymorphism. (Polymorphism ke 2 types — overloading aur overriding — Unit 3 me detail me aayenge.)
@@ -356,10 +405,12 @@ Jaise baccha apne maa-baap se genes (properties) leta hai — aankhon ka rang, h
 
 ## 1.11 Message Passing
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Message passing** is the mechanism by which objects communicate with each other. An object sends a **message** (a request / method call with parameters) to another object, and the receiving object performs the requested action and returns a result.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Objects aapas me **baat** karte hain. Ek object dusre ko "message" bhejta hai — matlab uska method call karta hai data ke saath.
 
 ```
@@ -374,7 +425,9 @@ Objects aapas me **baat** karte hain. Ek object dusre ko "message" bhejta hai �
 ```cpp
 s1.display();   // "s1 ko message gaya: apna display() chalao"
 ```
+> [!NOTE]
 > `s1.display()` ek message hai. `display()` ka kaam object khud jaanta hai — tumhe nahi pata andar print kaise hota hai.
+
 
 **3 hisse hote hain message ke:** (1) kisko message — object, (2) kya message — method ka naam, (3) saath me data — arguments.
 
@@ -382,8 +435,10 @@ s1.display();   // "s1 ko message gaya: apna display() chalao"
 
 ## 1.12 Dynamic Binding (Intro — detail Unit 3 me)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Dynamic binding** (also called late binding) is the mechanism in which the decision of which function to call is made **at run time**, based on the actual object — not at compile time.
+
 
 #### 💡 Easy me samajho
 - **Static binding (compile time):** Compiler pehle se decide kar leta hai kaunsa function chalega.
@@ -400,10 +455,12 @@ Dynamic Binding:  program run hote time decide hota hai → asli object decide k
 
 ## 1.13 Access Control & Access Specifiers ⭐⭐ (exam me table pakka aata hai)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Access specifiers** are keywords (`public`, `private`, `protected`) that define **who can access** the members (data members and member functions) of a class and from where.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Class ke andar 3 tarah ke zones hote hain — jaise ghar me:
 - **Public** = drawing room — koi bhi andar aa sakta hai (bahar se sab access kar sakte hain).
 - **Private** = bedroom / locker — sirf ghar wale (class ke apne methods) access kar sakte hain, bahar wala nahi.
@@ -446,8 +503,10 @@ flowchart TD
 
 ### 1.14.1 Association
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Association** is a relationship between two classes where one object is connected to another object, but neither owns the other. They simply interact/know each other.
+
 
 #### 💡 Easy me samajho
 Teacher aur Student ka relation — teacher student ko padhata hai, student teacher se padhta hai. Dono ek dusre ko **jaante** hain, par koi dusre ka **hissa nahi** hai. Teacher retire ho jaye to student gayab nahi hoga.
@@ -456,8 +515,10 @@ Teacher aur Student ka relation — teacher student ko padhata hai, student teac
 
 ### 1.14.2 Aggregation ("Has-A", kamzor wala)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Aggregation** is a "has-a" relationship in which one class contains another class as a part, but the part can **exist independently** of the whole. The part is not owned by the whole; usually it is held by reference/pointer.
+
 
 #### 💡 Easy me samajho
 **Department** me **Teacher** hota hai (department *has-a* teacher). Lekin teacher department ka hissa banke bhi **apni alag pehchan** rakhta hai — department band ho jaye to teacher kahi aur padha sakta hai. Teacher mar nahi jayega department ke saath.
@@ -469,8 +530,10 @@ Department ◇────── Teacher
 
 ### 1.14.3 Composition ("Has-A", mazboot wala)
 
-#### 📌 Exam Definition
+#### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Composition** is a strong "has-a" relationship in which one class is made up of another class as its part, and the part **cannot exist independently** — the lifetime of the part is controlled by the whole. If the whole is destroyed, the parts are also destroyed.
+
 
 #### 💡 Easy me samajho
 **Car** me **Engine** hota hai. Engine car ka **hissa** hai — car khatam to engine bhi khatam (alag se engine car ke bina kaam nahi karta us context me). Engine ka jeevan (lifetime) car ke saath bandha hai.
@@ -527,10 +590,12 @@ Teacher in dept: Sharma Sir
 | **Example** | Teacher — Student (padhana) | Department — Teacher | Car — Engine; House — Room |
 | **UML symbol** | `───` (simple line) | `◇──` (hollow diamond) | `◆──` (filled diamond) |
 
+> [!NOTE]
 > **Yaad rakhne ki trick:**
 > - Association = **"jaan-pehchan"** (knows-a)
 > - Aggregation = **"paas hai, par apna nahi"** (has-a, weak)
 > - Composition = **"hissa hai, mere bina nahi"** (has-a, strong)
+
 
 ---
 

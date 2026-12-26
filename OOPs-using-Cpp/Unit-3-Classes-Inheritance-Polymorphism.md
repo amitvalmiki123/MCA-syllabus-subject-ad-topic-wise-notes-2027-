@@ -1,6 +1,16 @@
+<div align="center">
+
 # Unit 3 — Classes, Inheritance & Polymorphism in C++
 
+### *Classes • Inheritance • Polymorphism — Sabse zyada marks wala unit ⭐*
+
+</div>
+
+---
+
+> [!NOTE]
 > **Syllabus line:** *Defining classes and accessing objects using C++, data members and member functions. Constructors and destructors, constructor overloading, copy constructor. Inheritance: types of inheritance, access control in inheritance. Introduction to polymorphism and its types. Concept of function overloading and function overriding. Introduction to virtual functions, pure virtual functions and abstract classes.*
+
 
 **Is unit me kya hai?** Unit 1 ke concepts (class, inheritance, polymorphism) ko **C++ code me asal me likhna**. Exam me yahan se **longest answers + programs** aate hain — constructors, inheritance ke 5 types (diagram ke saath), access control table, virtual functions, abstract classes. Ye unit sabse zyada marks deta hai, isliye isko sabse detail me diya hai.
 
@@ -8,8 +18,10 @@
 
 ## 3.1 Defining Classes and Accessing Objects in C++
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > In C++, a **class** is defined using the `class` keyword, containing data members and member functions under access specifiers. An **object** is created from the class (like a variable of that type), and its members are accessed using the **dot (`.`) operator** with the object name.
+
 
 ### 🧑‍💻 Class ka syntax (ye exam me likhna hi padta hai)
 
@@ -49,7 +61,9 @@ void Student::display() {  // bahar definition: ClassName::functionName
 }
 ```
 
+> [!NOTE]
 > `Student::display` matlab "Student class ki display function". `::` ko **scope resolution operator** kehte hain — MCQ me aata hai. Bade programs me tareeka 2 zyada use hota hai kyunki code saaf rehta hai.
+
 
 ### Object banana aur access karna
 
@@ -110,10 +124,12 @@ int main() {
 
 ## 3.2 Constructors ⭐⭐ (section C ka regular sawal)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **constructor** is a special member function of a class that has the **same name as the class**, has **no return type** (not even `void`), and is **automatically called** when an object is created. Its purpose is to **initialize** the data members of the object.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Constructor = object ke **janm ke time chalane wala function**. Jaise hi `Student s1;` likha, constructor khud chal jata hai taaki s1 ke dabbe (data members) sahi values se shuru hon — khaali/garbage values na rahein.
 
 ```
@@ -146,15 +162,19 @@ Constructor = object ke **janm ke time chalane wala function**. Jaise hi `Studen
 
 ### 3.2.1 Constructor Overloading
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Constructor overloading** means defining multiple constructors with the same name (class name) but different parameters in the same class. When an object is created, the matching constructor is called based on the arguments given.
+
 
 Ye bilkul Unit 2 ki **function overloading** jaisa hai — bas yahan function ka naam class ka naam hota hai. 3 constructors ek saath reh sakte hain kyunki unke parameters alag hain.
 
 ### 3.2.2 Copy Constructor ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **copy constructor** is a constructor that creates a new object by **copying the data members of another existing object** of the same class. Its syntax is `ClassName(const ClassName &other);` — it takes a reference to an object of the same class as its only parameter.
+
 
 **Copy constructor kab chalta hai? (3 situations — viva me poochte hain)**
 1. Jab ek object ko dusre object se initialize karo: `Student s3 = s2;`
@@ -169,7 +189,9 @@ Student(const Student &s) {   // copy constructor
 Student s3 = s2;   // s2 ki saari values s3 me copy ho jayengi
 ```
 
-> ⚠️ **Ek zaroori baat (advanced but exam me bonus):** Agar tum copy constructor na likho, compiler khud default copy constructor bana deta hai jo member-by-member copy karta hai. Lekin agar class me **pointer** hai (jaise dynamic array), to default copy **shallow copy** karegi — dono objects ek hi memory ko point karenge, jo bug/pagalpan ka kaaran banta hai. Isi liye khud ka copy constructor likhkar **deep copy** karte hain. Exam me "shallow vs deep copy" likhne se extra marks milte hain.
+> [!WARNING]
+> **Ek zaroori baat (advanced but exam me bonus):** Agar tum copy constructor na likho, compiler khud default copy constructor bana deta hai jo member-by-member copy karta hai. Lekin agar class me **pointer** hai (jaise dynamic array), to default copy **shallow copy** karegi — dono objects ek hi memory ko point karenge, jo bug/pagalpan ka kaaran banta hai. Isi liye khud ka copy constructor likhkar **deep copy** karte hain. Exam me "shallow vs deep copy" likhne se extra marks milte hain.
+
 
 ```
 SHALLOW COPY (default, samasya wali):
@@ -183,10 +205,12 @@ DEEP COPY (apna copy constructor):
 
 ### 3.2.3 Destructor ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **destructor** is a special member function whose name is the class name prefixed with `~` (tilde). It has no return type, takes no parameters, cannot be overloaded, and is **automatically called** when an object goes out of scope or is destroyed. Its purpose is to **release/free the memory** and resources used by the object.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Constructor object ko **janm** deta hai (memory leta hai, values set karta hai). Destructor object ke **marne ke time** saaf-safai karta hai — jo memory/resources liye the wo wapas chhod deta hai. Jaise hotel check-out ke time key wapas.
 
 ```cpp
@@ -243,10 +267,12 @@ Destructor called for Rahul
 Destructor called for Unknown
 ```
 
+> [!TIP]
 > **Dhyaan do:**
 > - 3 constructor calls main() me objects bante hi ho gayi.
 > - Destructor **ultay order** me chale: s3 → s2 → s1 (sabse baad me bana object sabse pehle khatam hota hai — stack jaisa, pehle aao pehle... nahi, **last-in first-out**).
 > - Destructor ke liye tumne koi call nahi likhi — khud chala.
+
 
 ### Table — Constructor vs Destructor ⭐
 
@@ -263,10 +289,12 @@ Destructor called for Unknown
 
 ## 3.3 Inheritance ⭐⭐⭐ (sabse bada topic — 15 marks pakka)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Inheritance** is an OOP mechanism in which a new class (derived/sub class) acquires the data members and member functions of an existing class (base/super class) and can add its own additional members. It promotes **code reusability**.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Purani class = **maata-pita**. Nayi class = **baccha**. Bacche ko maa-baap ki properties milti hain (using public/protected inheritance), aur bacche ki apni khud ki properties bhi hoti hain. Maa-baap ka code dobara likhne ki zaroorat nahi.
 
 ```
@@ -304,7 +332,9 @@ public:
 // d.derivedFunc() ✅ (apna khud ka)
 ```
 
+> [!NOTE]
 > `class Derived : public Base` — colon `:` ke baad access specifier (`public`/`protected`/`private`) aur phir base class ka naam. Ye access specifier decide karta hai base ke members derived me kis level se dikhenge (neeche table hai).
+
 
 ### 3.3.1 Types of Inheritance ⭐⭐⭐ (5 types — diagram + example ke saath)
 
@@ -313,7 +343,9 @@ Exam me aksar poochte hain "**kisi ek type** ko diagram + example ke saath samjh
 #### Type 1: Single Inheritance (1 parent → 1 child)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > In single inheritance, a derived class inherits from **only one base class**.
+
 
 ```
 Animal ──────► Dog
@@ -332,7 +364,9 @@ d.bark();  // ✅ apna function
 #### Type 2: Multiple Inheritance (kai parents → 1 child)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > In multiple inheritance, a derived class inherits from **more than one base class** at the same time.
+
 
 ```
 Father ──┐
@@ -351,12 +385,16 @@ Child ch;
 ch.fatherInfo(); ch.motherInfo(); ch.childInfo();  // teeno milenge!
 ```
 
-> ⚠️ **Multiple inheritance ki problem — Diamond Problem:** Agar dono parents ka ek hi common dada (grandparent) hai, to child ke paas us dada ki property **2 copies** me aa jayegi — compiler confuse ho jayega kaunsi copy use kare. Solution: `virtual` base class use karte hain (Type 5 dekho).
+> [!WARNING]
+> **Multiple inheritance ki problem — Diamond Problem:** Agar dono parents ka ek hi common dada (grandparent) hai, to child ke paas us dada ki property **2 copies** me aa jayegi — compiler confuse ho jayega kaunsi copy use kare. Solution: `virtual` base class use karte hain (Type 5 dekho).
+
 
 #### Type 3: Multilevel Inheritance (chain — dada → papa → baccha)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > In multilevel inheritance, a class is derived from another derived class, forming a **chain**. Example: Person → Employee → Manager.
+
 
 ```
 Person ──► Employee ──► Manager
@@ -377,7 +415,9 @@ m.manage();  // ✅ khud ki
 #### Type 4: Hierarchical Inheritance (1 parent → kai children)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > In hierarchical inheritance, **one base class is inherited by multiple derived classes**. All children share the common properties of the parent but add their own features.
+
 
 ```
         Vehicle (parent)
@@ -398,7 +438,9 @@ Bike b; b.move(); b.bikeInfo();    // move() parent se mili
 #### Type 5: Hybrid Inheritance (upar wale types ka mix)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > Hybrid inheritance is a combination of two or more types of inheritance (for example, single + hierarchical, or multiple + multilevel). It can lead to the **diamond problem**, which is solved by using **virtual inheritance**.
+
 
 ```
    A
@@ -441,6 +483,9 @@ Child class
 
 ### Table — Inheritance ke 5 types ek nazar me ⭐
 
+> [!IMPORTANT]
+> ⭐ **5 types ke diagram + example taiyaar rakho — Section C pakka!**
+
 | Type | Structure | Real-life example |
 |---|---|---|
 | **Single** | 1 base → 1 derived | Animal → Dog |
@@ -454,6 +499,9 @@ Child class
 **Sawal ye hota hai:** "Base class ka `public` member derived class me `private` inheritance par kya ban jata hai?"
 
 **Jawaab ye table hai** — base member ki visibility × inheritance mode:
+
+> [!IMPORTANT]
+> ⭐ **Ye table 5-marker me pakka aata hai — rat lo!**
 
 | Base class member | `: public` inheritance me | `: protected` inheritance me | `: private` inheritance me |
 |---|---|---|---|
@@ -484,10 +532,12 @@ class Derived : public Base {
 
 ## 3.4 Polymorphism ⭐⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Polymorphism** (from Greek: *poly* = many, *morphos* = forms) is the ability of OOP to make a single interface (function name) take **many forms** — the same function behaves differently depending on the object or arguments. It helps in reusability and flexibility of code.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 "Draw" ek hi button hai, par Circle par dabao to circle, Rectangle par dabao to rectangle banta hai. Naam ek, kaam alag-alag. Yahi polymorphism hai.
 
 ### Polymorphism ke 2 types ⭐ (diagram)
@@ -515,7 +565,9 @@ flowchart TD
 ### Function Overloading (same class ke andar — compile time)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > **Function overloading** is defining multiple functions with the **same name but different parameters** (number or types) **within the same class**. Selection is done at compile time.
+
 
 ```cpp
 class Calculator {
@@ -532,7 +584,9 @@ add(1, 2, 3);     // teesra wala -> 6
 ### Function Overriding (base/derived class ke beech — run time)
 
 #### 📌 Definition
+> [!IMPORTANT]
 > **Function overriding** occurs when a **derived class defines a function with the same signature (name + parameters) as a function in its base class**, replacing the base class version. When called through a base class pointer, the derived class function is executed (runtime polymorphism).
+
 
 ```cpp
 class Animal {
@@ -563,6 +617,9 @@ flowchart LR
 
 ### Table ⭐⭐ — Overloading vs Overriding (exam ka favourite sawal)
 
+> [!IMPORTANT]
+> ⭐ **Overloading vs Overriding — exam ka favourite sawal!**
+
 | Basis | Function Overloading | Function Overriding |
 |---|---|---|
 | **Kahan hoti hai?** | **Same class** ke andar | **Base aur derived class** ke beech |
@@ -574,18 +631,22 @@ flowchart LR
 | **Example** | `add(2,3)`, `add(2.5,3.5)`, `add(1,2,3)` | `Animal::sound()` vs `Dog::sound()` |
 | **Keyword zaroori?** | Nahi | `virtual` lagane se hi run-time behaviour milti hai |
 
+> [!TIP]
 > **Ek line me yaad karo:**
 > - Over**loading** = **ek class, ek naam, kai param** → compiler chunta hai.
 > - Over**riding** = **do classes, ek naam, ek signature** → derived wala jeet ta hai, run time par.
+
 
 ---
 
 ## 3.6 Virtual Functions ⭐⭐⭐ (runtime polymorphism ki jaan)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **virtual function** is a member function of a base class that is declared with the `virtual` keyword and can be **overridden in derived classes**. When a derived object is accessed through a base class pointer/reference, the **derived class's version** of the function is called at run time. This achieves runtime polymorphism through dynamic binding.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Bina `virtual` ke: base class pointer hamesha **base class ka hi function** chalata hai, chahe object derived ka ho (galti!). `virtual` lagane se compiler ko bol rahe ho — "ruk jao, run time par dekho asli object kya hai, uska function chalao."
 
 ### ⚠️ Bina virtual ke kya problem hoti hai (ye example samjho — viva me pakka poochte hain)
@@ -636,13 +697,17 @@ flowchart TD
 
 ## 3.7 Pure Virtual Functions & Abstract Classes ⭐⭐⭐
 
-### 📌 Exam Definitions
+### 📌 DEFINITION — Exam me likhne ke liyes
 
+> [!IMPORTANT]
 > **Pure virtual function:** A virtual function in a base class that has **no implementation** in the base class and is declared by assigning `= 0`. e.g. `virtual void draw() = 0;` It forces derived classes to provide their own implementation.
 
+
+> [!IMPORTANT]
 > **Abstract class:** A class that contains **at least one pure virtual function**. Such a class cannot be used to create objects directly; it only serves as a **base class/interface** for derived classes.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Kuch classes **adhoori (incomplete)** hoti hain — jaise "Shape" (Aakaar) ek soch hai, asal me koi Shape-like cheez hoti nahi; asal cheezein Circle, Rectangle hoti hain. `Shape` class ye kehti hai: "Jo mera baccha banega, use `draw()` banana hi padega — warna main object banne nahi dungi."
 
 ```
@@ -728,3 +793,4 @@ Drawing a Rectangle
 10. Pure virtual `= 0` → abstract class → object nahi ban sakta, par pointer ban sakta hai; derived ko function implement karna hi padega.
 
 **Poore Units 1-3 ka 1-page revision:** [`00-Exam-Quick-Revision.md`](00-Exam-Quick-Revision.md) → exam se pehle wahi padho.
+revision:** [`00-Exam-Quick-Revision.md`](00-Exam-Quick-Revision.md) → exam se pehle wahi padho.

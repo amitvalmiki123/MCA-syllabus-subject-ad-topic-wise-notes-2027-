@@ -1,6 +1,16 @@
+<div align="center">
+
 # Unit 2 — Introduction to C++ (Basics)
 
+### *C++ Basics • Language Foundation — Programs ke saath*
+
+</div>
+
+---
+
+> [!NOTE]
 > **Syllabus line:** *Introduction to C++: history and features of C++, structure of a C++ program, compilation and execution, tokens, variables, constants, and data types. Basic input and output operations. Control structures including conditional statements, switch statements, looping statements and break and continue statements. Function declaration and definition, parameters and return values, default arguments and function overloading.*
+
 
 **Is unit me kya hai?** Ye C++ language ki **neev (foundation)** hai — program likhna, compile karna, data types, input-output, if-else/loops, aur functions. Yahan se **program-based sawal** sabse zyada aate hain (Section B/C me chhota program likhne ko milta hai).
 
@@ -8,7 +18,7 @@
 
 ## 2.1 History of C++
 
-### 📌 Exam Definition / Points (5 marks)
+### 📌 DEFINITION — Exam me likhne ke liye / Points (5 marks)
 
 | Year | Kya hua |
 |---|---|
@@ -19,11 +29,13 @@
 | **2011, 2014, 2017, 2020...** | Naye versions aaye — C++11, C++14, C++17, C++20 — har baar language modern hoti gayi. |
 
 **Ek line me yaad karo:**
+> [!IMPORTANT]
 > *C++ ko Bjarne Stroustrup ne 1979-83 me Bell Labs me banaya. Pehle iska naam "C with Classes" tha kyunki ye C me classes jodkar banayi gayi thi.*
+
 
 **Naam "C++" kyon?** C++ me `++` matlab "ek level up / increment" — matlab "C se ek kadam aage". (`++` ko C me "plus plus" yani value badhana bolte hain.)
 
-### 💡 Easy me samajho
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 1970s me C language aayi — fast thi par **bade programs** ke liye data safe nahi tha (Unit 1 wali problem). Isliye Stroustrup ne C ke upar **OOP (class/object)** jod diya taaki dono duniya ka fayda mile: C ki speed + OOP ki safety. Isi liye C++ ko **"C ka superset"** kehte hain — jo C me likha hai, aksar wo C++ me bhi chal jata hai.
 
 ---
@@ -45,7 +57,9 @@
 11. **Dynamic memory allocation:** `new` aur `delete` se program chalte time (runtime) memory le sakte hain.
 12. **Portable:** Ek OS ke liye likha code dusre OS par bhi (thode changes ke saath) chal jata hai.
 
+> [!TIP]
 > **Exam tip:** 5 marks me upar wale **6-8 features + 1 line each** likho. Zyada lamba ratna mat, points yaad rakho.
+
 
 ---
 
@@ -88,7 +102,9 @@ Hello, C++!
 | `return 0;` | Operating system ko batata hai ki program sahi se khatam hua. | |
 | `;` | **Statement terminator.** Bina `;` ke line khatam nahi hoti — sabse common error yehi hai. | |
 
+> [!TIP]
 > **Exam me agar "structure of C++ program" aaye to ye diagram + upar wali table + hello world program likhna — full marks pakke.**
+
 
 ---
 
@@ -121,16 +137,20 @@ g++ program.cpp -o program     # compile + link → executable 'program' bana
 ./program                      # run karo (Linux) / program.exe (Windows)
 ```
 
+> [!TIP]
 > **Yaad karo order:** **Source → Compiler → Object code → Linker → Executable → Loader → Memory → CPU Execution.**
+
 
 ---
 
 ## 2.5 Tokens ⭐ (Section A me 1-mark pakka)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **token** is the **smallest meaningful unit** of a C++ program — the building blocks of the language. The compiler breaks the program into tokens and analyzes them.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Jaise vaaky ko todne se words milte hain ("Ram school gaya" → Ram / school / gaya), waise program ko todne se tokens milte hain.
 
 **Example line lo:**
@@ -159,10 +179,12 @@ Iske tokens: `int` (keyword) | `total` (identifier) | `=` (operator) | `500` (li
 
 ## 2.6 Variables ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **variable** is a named memory location used to store a value that can change during program execution. It has a name, a data type, a value and a memory address.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Variable = **naam wala dabba (box)** jisme value pada hai. Naam se dabba pehchante ho, andar jo rakha hai wo tum badal sakte ho.
 
 ```
@@ -193,10 +215,12 @@ marks = 90;         // Assignment: pehle se bane dabbe me nayi value daali
 
 ## 2.7 Constants
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **constant** is a named memory location whose value **cannot be changed** once initialized. In C++, constants are created using the `const` keyword or by writing literal values directly.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Variable wala dabba hai jisme **taala laga hai** — value ek baar daali, phir badal nahi sakte. `PI = 3.14` jaisi fixed values ke liye use hota hai.
 
 ```cpp
@@ -215,10 +239,12 @@ const int MAX_MARKS = 100;   // constant
 
 ## 2.8 Data Types ⭐⭐ (table wala sawal)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **data type** specifies the type of data a variable can hold and the operations that can be performed on it. It tells the compiler how much memory to allocate and how to interpret the value.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Jaise dabbe par likha hota hai "ye dabba paani ke liye hai, ye aata ke liye" — waise hi data type compiler ko batata hai is dabbe me kya ayega (number? letter?) aur kitni jagah chahiye.
 
 ```mermaid
@@ -301,14 +327,18 @@ Passed = 1
 Max Marks (constant) = 100
 ```
 
+> [!TIP]
 > **Dhyaan do:** `bool passed = true` print karne par `1` aaya — kyunki `cout` bool ko number (1/0) ki tarah dikhata hai. Ye MCQ me aata hai!
+
 
 ---
 
 ## 2.9 Basic Input / Output Operations ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > Input operation takes data from the user, and output operation displays results on the screen, using the standard streams of C++ (`cin` for input, `cout` for output) defined in the `iostream` header file.
+
 
 | Tool | Kaam | Symbol | Example |
 |---|---|---|---|
@@ -403,8 +433,10 @@ else                  cout << "Grade C";
 
 ### 2.10.2 switch Statement ⭐ (break wala sawal aksar aata hai)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > `switch` is a multi-way decision statement that selects one block of code to execute based on the value of an expression, matching it against a list of constant cases. A `break` statement is used to exit the switch after a case is executed; `default` handles the case when no match is found.
+
 
 ```cpp
 int day = 3;
@@ -424,8 +456,10 @@ switch (day) {
 
 ### 2.10.3 Looping Statements — for, while, do-while ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > Looping statements execute a block of code **repeatedly** until a condition becomes false. C++ provides `for`, `while` and `do-while` loops.
+
 
 ```mermaid
 flowchart LR
@@ -459,6 +493,9 @@ do {
 
 ### Table ⭐ — for vs while vs do-while (difference wala sawal)
 
+> [!IMPORTANT]
+> ⭐ **`do-while` wali line sabse zyada poochi jati hai — pakka yaad rakho!**
+
 | Basis | `for` loop | `while` loop | `do-while` loop |
 |---|---|---|---|
 | **Kahan use?** | Jab iterations (baaar ki sankhya) pehle se pata ho | Jab condition par depend ho, count pehle se na pata ho | Jab body **kam se kam ek baar** chalani ho |
@@ -467,7 +504,9 @@ do {
 | **Kam se kam kitni baar chalega?** | 0 baar (condition pehle se false ho to) | 0 baar | **1 baar** (chahe condition false ho) ⭐ |
 | **Example** | `for (i=1; i<=10; i++)` | `while (n != 0)` | `do {...} while (choice != 0);` (menu program) |
 
+> [!TIP]
 > **Sabse important line:** `do-while` me body pehle chalti hai, condition baad me check hoti hai — isliye kam se kam **1 baar** to chalega hi. Baaki dono me 0 baar bhi chal sakta hai.
+
 
 ### 2.10.4 break aur continue ⭐
 
@@ -499,10 +538,12 @@ Numbers 1 to 10 (skip 5, stop after 8): 1 2 3 4 6 7 8
 
 ## 2.11 Functions ⭐⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **function** is a block of reusable code that performs a specific task. It takes input (parameters), processes it, and optionally returns a result. Functions make a program modular, reusable and easy to debug.
 
-### 💡 Easy me samajho
+
+### 💡 Easy me samajho — ratna nahi, samajhna hai
 Function = **ready-made kaam wala dabba**. Jaise `add()` ek dabba hai: andar 2 numbers daalo, bahar answer aata hai. Har baar jod ka code likhne ki zaroorat nahi — ek baar banao, hazaar baar use karo.
 
 ```mermaid
@@ -546,12 +587,16 @@ flowchart LR
 | **Return value** | Function jo result wapas bhejta hai (`return`) |
 | **return type** | Wapas kya ayega — `int`, `double`, ya kuch nahi (`void`) |
 
+> [!NOTE]
 > **`void` matlab "kuch wapas nahi aayega"** — jaise `void greet()` sirf print karta hai, number wapas nahi deta.
+
 
 ### 2.11.1 Default Arguments ⭐
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > A **default argument** is a value given to a function parameter in the declaration, which is used automatically if the caller does not pass any value for that parameter.
+
 
 #### 💡 Easy me samajho
 Function me ek "default setting" de di. User value de to wo use hogi, na de to default wali chalegi. Jaise ATM PIN — try nahi kiya to default... thik hai, example se samjho:
@@ -570,8 +615,10 @@ greet("Rahul");    // value di -> "Hello, Rahul!"
 
 ### 2.11.2 Function Overloading ⭐ (Unit 3 me polymorphism ke saath dobara aayega)
 
-### 📌 Exam Definition
+### 📌 DEFINITION — Exam me likhne ke liye
+> [!IMPORTANT]
 > **Function overloading** means defining **two or more functions with the same name** in the same scope, but with **different parameters** (different number of arguments or different types). The compiler selects the correct function based on the arguments passed.
+
 
 #### 💡 Easy me samajho
 Ek naam, kayi kaam — bas parameter dekh kar compiler samajh jayega kaunsa wala chalana hai. Jaise "add" naam se tum numbers bhi jod sakte ho, decimal bhi, teeno numbers bhi.
@@ -595,7 +642,9 @@ multiply(2.5, 4.0);  // double wala chalega -> 10
         20 wapas              10 wapas
 ```
 
+> [!NOTE]
 > **Important:** Sirf **return type** alag hone se overloading **nahi** hoti — parameters (number/type) alag hone chahiye. `int f()` aur `double f()` same parameters ke saath overload nahi honge.
+
 
 ### 🧑‍💻 Poora code — declaration, definition, default args, overloading
 

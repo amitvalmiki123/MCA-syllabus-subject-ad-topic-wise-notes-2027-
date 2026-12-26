@@ -1,7 +1,17 @@
+<div align="center">
+
 # OOPs using C++ — Topic-wise Notes (Units 1, 2, 3)
 
+### *MCA Sem-I &nbsp;•&nbsp; MCA6.5DCCT105 — OOPs using C++ (Units 1–3)*
+
+</div>
+
+---
+
+> [!NOTE]
 > **Paper:** MCA6.5DCCT105 — OOPs using C++/Java (MGSU Bikaner, MCA Sem-I, 2026-27 syllabus)
 > **Scope of these notes:** Unit I, II aur III ke **saare C++ topics** — definition + easy explanation + example + diagram ke saath.
+
 
 ## 📂 Files kya hai?
 
@@ -38,4 +48,6 @@ flowchart TD
 
 **Padhne ka order:** Unit 1 (concept samjho) → Unit 2 (C++ ki basics) → Unit 3 (concept ko code me lagao) → `00-Exam-Quick-Revision.md` (revise karo).
 
-> ⚠️ Ek note: Data type sizes (jaise `int` = 4 bytes) compiler/machine par depend karte hain. Notes me jo size diya hai wo aam modern compiler (g++) ka hai — exam me "generally 4 bytes" likhna safe hai.
+> [!WARNING]
+> Ek note: Data type sizes (jaise `int` = 4 bytes) compiler/machine par depend karte hain. Notes me jo size diya hai wo aam modern compiler (g++) ka hai — exam me "generally 4 bytes" likhna safe hai.
+
