@@ -21,6 +21,7 @@
 | [`Unit-2-Cpp-Basics.md`](Unit-2-Cpp-Basics.md) | C++ history & features, program structure, compilation, tokens, variables/constants/data types, input-output, control structures, loops, break/continue, functions, default arguments, function overloading |
 | [`Unit-3-Classes-Inheritance-Polymorphism.md`](Unit-3-Classes-Inheritance-Polymorphism.md) | Classes/objects in C++, constructors/destructor, copy constructor, inheritance ke 5 types, access control in inheritance, polymorphism, overloading vs overriding, virtual & pure virtual functions, abstract classes |
 | [`00-Exam-Quick-Revision.md`](00-Exam-Quick-Revision.md) | Har unit ka **1-page quick revision** + important MCQs + viva questions (exam se pehle raat ko yahi padho) |
+| [`pdf/OOPs-CPP-Complete-Notes-Print.pdf`](pdf/OOPs-CPP-Complete-Notes-Print.pdf) | 🖨️ **Print-ready PDF** — cover + Contents (page numbers ke saath), colored headings, highlighted definition boxes, styled tables/code aur diagrams image banke. Print karwana ho to bas yehi file print karo. |
 | [`programs/`](programs/) | Saare example programs (`.cpp`) — compile karke verified. Tum khud run karke output match kar sakte ho. |
 
 ## 🎯 Notes kaise use karein (exam pattern ke hisaab se)
